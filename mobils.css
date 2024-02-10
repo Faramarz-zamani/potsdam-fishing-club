@@ -1,0 +1,19 @@
+#row1{
+    
+    margin-top: 10px;
+  }
+  #row1 .col-sm-3{
+    
+    margin-top: 10px;
+  }
+
+  .row #order1{
+    order:2;
+  }
+
+  .row #order2{
+    order:3;
+  }
+  
+ 
+
